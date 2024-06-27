@@ -5,8 +5,11 @@ Items in our game are represented as physical objects without collision, of whic
 New items are made by inheriting from a base Item template. The new item can then be assigned a new script containing additional code like the ```use``` function, whilst also inheriting all features from the parent Item node. This allows for consistency accross all shared features of the items.
 
 We used the these features to make the following items:
-### Keys
-Keys are items which by themselves can only be held, but they will automatically be used when near a keyhole, which allows certain doors to be opened. This is easily achieved by checking if the held item is a key.
+### The key
+The key is an item which by itself can only be held, but will automatically be used when near a keyhole, which allows certain doors to be opened. This is easily achieved by checking tapping into the item's properties, and checking if it's a key.
+
+### The welder
+The welder is functionally identical to the key; it will automatically be used when near a damaged wall, repairing the wall. This also allows for certain doors to open.
 
 ### Potions
 Potions are consumables which apply (temporary) buffs to the player, and will disappear after usage. We implemented 3 types of potions:
@@ -14,5 +17,5 @@ Potions are consumables which apply (temporary) buffs to the player, and will di
 * A speed potion, which increases the player's horizontal movement speed for a set amount of time.
 * A strength potion, which increases the player's attack damage for a set amount of time.
 
-### Bombs
+### The bomb
 When used, bombs will be ignited and thrown according to the player's direction and veloctiy, and will explode after a set delay. The explosion will cause damage to all entities in the blast radius, which is visually marked red. After ignition, bombs can still be picked up and thrown which allows for counterplays to take place.
