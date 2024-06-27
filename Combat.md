@@ -6,14 +6,16 @@ var ability1_cooldown : int = 20
 var ability2_cooldown : int = 40
 
 var ability1_title : String = "Strength buff"
-var ability2_title : String = "Upgrade weapon"`
+var ability2_title : String = "Upgrade weapon"
+
+`
 
 and 2 functions:
 
 `
 func ability1():
 
- func ability2():
+func ability2():
 `
 
 This way if a player wants to use the first ability of its class, it does not need to know what class it has. 
