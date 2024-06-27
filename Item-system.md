@@ -1,10 +1,12 @@
 # The item system
-Items in our game are represented as physical objects without collision, of which you can only hold one at a time. They spawn on the floor and can be picked up using the 'interact' keybind. When picked up, the item will float above the player's head until dropped or used. Useble items can be used using the 'use' keybind, which allows for any function to called. This means we are able to assign unique actions to each item. Lastly the item system also has support for easily deleting items.
+Items in our game are represented as physical objects without collision, of which you can only hold one at a time. They spawn on the floor and can be identified by their floating animation. These items can be picked up using the _interact_ keybind, after which the item will float above the player's head until dropped or used. Useble items can be used using the _use_ keybind, which allows for a definable function ```use``` to be called. This means we are able to assign unique, custom made actions to each item. Lastly the item system also has support for easily deleting items.
 
-## Items we made
-We used the item sytem to make the following items:
+## Making items
+New items are made by inheriting from a base Item template. The new item can then be assigned a new script containing additional code like the ```use``` function, whilst also inheriting all features from the parent Item node. This allows for consistency accross all shared features of the items.
+
+We used the these features to make the following items:
 ### Keys
-Keys are items which by themselves can only be held, but they will automatically be used when near a keyhole. These keyholes will in turn open a door.
+Keys are items which by themselves can only be held, but they will automatically be used when near a keyhole, which allows certain doors to be opened. This is easily achieved by checking if the held item is a key.
 
 ### Potions
 Potions are consumables which apply (temporary) buffs to the player, and will disappear after usage. We implemented 3 types of potions:
