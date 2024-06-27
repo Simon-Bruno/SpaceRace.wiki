@@ -29,7 +29,7 @@ The portal shader is designed to create an animated, otherworldly effect for por
 - Smooth Transitions: Utilizing smoothstep functions, the shader creates soft, smooth transitions and blends between different parts of the portal texture.
 
 Thunder Shader (thunder_shader.tres)
-
+*The necessary particles have been made in Adobe PhotoShop and Blender.
 The thunder shader simulates electric beams or death rays, essential for creating intense and dramatic visual effects:
 
 - Time-Based Animation: The shader uses the TIME variable to animate the electric beams, making them pulse and flicker dynamically.
