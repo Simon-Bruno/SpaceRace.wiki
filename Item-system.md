@@ -18,4 +18,4 @@ Potions are consumables which apply (temporary) buffs to the player, and will di
 * A strength potion, which increases the player's attack damage for a set amount of time.
 
 ### The bomb
-When used, bombs will be ignited and thrown according to the player's direction and veloctiy, and will explode after a set delay. The explosion will cause damage to all entities in the blast radius, which is visually marked red. After ignition, bombs can still be picked up and thrown which allows for counterplays to take place.
+Since all items are rigid bodies, we can set physics parameters like gravity, friction and bounce, and also apply velocity. So when bombs are used, they will be 'ignited' and thrown according to the player's direction and velocity, bouncing around until the fuse runs out. At that point the bomb will explode and cause damage to all entities in the blast radius, which is visually marked red. But even after ignition, bombs can still be picked up and thrown, which allows for exicting counterplays to take place.
