@@ -24,16 +24,11 @@ func load_settings_data():
 	loaded_data = {}
 ```
 
-## Container Tab 
-1. [Graphics](#graphics) 
-2. [Audio](#audio)
-3. [Controls](#controls) 
-
-### Graphics
+## Graphics
 In the graphics tab the user can change the window settings, resolution settings and show fps settings. There are four modes for the window settings, namely Full-screen, Windowed, Borderless Windowed and Borderless Full-screen. The resolution can be changed to 1920 x 1080, 1280 x 720 and 1152 x 648. The show FPS option allows the player the turn on the fps meter in the game and to turn it off. 
 
-### Audio
+## Audio
 The audio tab consists of three settings options. The audio is divided into three audio busses, namely the Master, Music and SFX bus. The Master bus is the main audio bus, which means that setting this to 0% will turnoff all audio in the game. The Music bus controls all of the music tracks that we have made. The SFX bus controls the sound effects that are integrated into our game. The user can change an audio option by dragging the slider. 
 
-### Controls
+## Controls
 The controls tab enables the user to rebind hotkeys. For example, the user can change the hotkey for the ```use_item``` action by pressing the button on the right-hand side of the action and then pressing a key that the user wants the action to be binded to. 
