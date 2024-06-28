@@ -25,7 +25,7 @@ Once all the walls are placed, the engine will try to place the objects. This pa
 * Hindering lasers (ENEMY_LASER)
 * Buff potions (BUFF)
 
-The keys, called ITEM, and boxes will only use the arguments of minimal and maximum distance. If a button is spawned in the script, this will link to the door. The lasers might have an argument of 'set_length', but this is ignored. All of the buttons and lasers will be spawned on the edges of the room. The hindering lasers, called ENEMY_LASER in the script, will expect more arguments. It will expect a set_activation argument and minimum and maximum distances for spawning the buttons to activate the laser. The buff potions use the same basic arguments of minimum and maximum distance, but can receive an argument call buff_type which will set the buff type to a specific type. If the buff_type is not specified, the type of buff is decided randomly. If a type is given which the parser does not understand, it will print an warning message and will not include it in the map.
+The keys, called ITEM, and boxes will only use the arguments of minimal and maximum distance. If a button is spawned in the script, this will link to the door. The lasers might have an argument of 'set_length', but this is ignored. All of the buttons and lasers will be spawned on the edges of the room. The hindering lasers, called ENEMY_LASER in the script, will expect more arguments. It will expect a 'set_activation' argument and minimum and maximum distances for spawning the buttons to activate the laser. The buff potions use the same basic arguments of minimum and maximum distance, but can receive an argument call buff_type which will set the buff type to a specific type. If the buff_type is not specified, the type of buff is decided randomly. If a type is given which the parser does not understand, it will print an warning message and will not include it in the map.
 
 The expected standard structure:
 ```
@@ -72,7 +72,7 @@ create_object BUFF
 ```
 
 # Enemy generation
-The enemies are generated as last. The enemy generation will only spawn melee enemies. There are three basic arguments for enemy generation. The minimal and maximum distance which are needed for everything, but also the argument set_group_size is needed for generation. This will assure that as many enemies are added as specified in the file. There are some optional arguments, 'set_loose_grouping' will place the enemies randomly inside a default radius of 2 around the midpoint that is decided on by the minimal and maximum distance. This radius can be changed by the argument 'radius'. The part of the file that spawns enemies should begin with the header <ENEMY_GENERATION>.
+The enemies are generated as last. The enemy generation will only spawn melee enemies. There are three basic arguments for enemy generation. The minimal and maximum distance which are needed for everything, but also the argument 'set_group_size' is needed for generation. This will assure that as many enemies are added as specified in the file. There are some optional arguments, 'set_loose_grouping' will place the enemies randomly inside a default radius of 2 around the midpoint that is decided on by the minimal and maximum distance. This radius can be changed by the argument 'radius'. The part of the file that spawns enemies should begin with the header <ENEMY_GENERATION>.
 
 Standard structure:
 ```
