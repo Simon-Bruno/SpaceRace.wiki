@@ -1,5 +1,3 @@
-# DUNGEON GAME
-
 ### Concept
 2 teams (2v2) race to take over a spaceship, fighting against aliens/monkeys.
 
