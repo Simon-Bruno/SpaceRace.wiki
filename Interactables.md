@@ -23,3 +23,6 @@ Portals allow the player to teleport. Portals always come in pairs, and teleport
 
 ## Lasers
 Lasers are placed in rooms, and if a player touches one, they die. Therefore, it is not possible to walk through a laser. Buttons or pressure plates can be used to turn lasers on or off. Lasers can also be set to automatically turn on and off using a timer.
+
+## Terminal
+Terminals are placed in a room. When the player comes nearby, the player gets a series of equations, after which, when solved, the linked intractable triggers (mostly a door).
