@@ -40,7 +40,6 @@
 - Github
 - GoDot (Golang Python-like)
 - Blender & Magica Voxel
-- Heroku (optional for server)
 - Suno
 - jsfxr
 
