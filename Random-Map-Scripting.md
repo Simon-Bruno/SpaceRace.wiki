@@ -79,10 +79,11 @@ Standard structure:
 <ENEMY_GENERATION>
 create_mob MELEE
 {
-    set_min_distance 5
-    set_max_distance 8
-    set_group_size 3
-    set_loose_grouping
+    set_min_distance x
+    set_max_distance y
+    set_group_size z
+    set_loose_grouping (optional)
+    radius r
 }
 
 create_mob MELEE
