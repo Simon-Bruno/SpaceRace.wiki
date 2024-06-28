@@ -1,4 +1,5 @@
-The main component of the game is the randomly generated maps. These maps can be created in a file with the 
+The main component of the game is the randomly generated maps. These maps can be created in a file with the extension '.rms'. If the file does not have this extension, it will not be identified as Random Map Script. If the file is not identified, the game will not choose the file as Random Map Script to base a room off of.
+
 # Wall Generation
 The Random Map Scripting (RMS) engine will first place all the wall in the room. Since this might result in rooms where the wall completely block the exit of the room. The algorithm will first trace a path from the start to the finish of the room. This assures that there will always be a path for the players to follow from the start to the end of the room. The walls objects that are given by the parser will be sorted on length. This means that the longer walls which are harder to spawn, will be first created. This creates the largest possibility for all the walls inside the script to be spawned in the room. The part of the file that is responsible for creating walls should be started by <WALL_SETUP>.
 
