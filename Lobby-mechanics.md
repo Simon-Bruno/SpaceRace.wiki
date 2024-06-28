@@ -23,7 +23,7 @@ The space shuttle hologram shader uses a spatial shader type and is designed to 
 - Fresnel Effect: This effect is used to enhance the edges of the hologram, making it appear more three-dimensional and visually striking.
 - Alpha Control: The final transparency of the hologram is adjusted to make it more or less transparent based on the desired effect.
 
-## Portal
+## Portal Shaders
 
 The portal shader (portal.tres) is designed to create an animated, otherworldly effect for portals in the game. It leverages various nodes and parameters to achieve a dynamic appearance:
 
@@ -32,7 +32,7 @@ The portal shader (portal.tres) is designed to create an animated, otherworldly 
 - Texture Integration: The shader uses texture inputs to add complexity and detail to the portal surface.
 - Smooth Transitions: Utilizing smoothstep functions, the shader creates soft, smooth transitions and blends between different parts of the portal texture.
 
-## Thunder
+## Thunder Shaders
 
 *The necessary particles have been made in Adobe PhotoShop and Blender.
 The thunder shader simulates electric beams or death rays, essential for creating intense and dramatic visual effects:
