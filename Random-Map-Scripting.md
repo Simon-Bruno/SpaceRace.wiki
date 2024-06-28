@@ -1,0 +1,1 @@
+The main component of the game is the randomly generated maps. 
