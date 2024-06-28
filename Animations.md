@@ -1,0 +1,3 @@
+For our animations, the object files were imported into blender. From there on, the models were rigged. After the initial rigging was completed, animations were added to the rigs.
+
+The animations in Godot are played through different animationplayers. Each animationplayer has a different play speed, to take note of the different variables that can be altered. To synchronise the animations over multiple clients, RPCs (remote procedure calls) are made to apply the animations to the models across different clients.
