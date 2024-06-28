@@ -1,3 +1,7 @@
 # Custom rooms
 
 Space race has an easy to use custom room creation tool. Inside the GodotEditor a person can define a room by placing different objects in a gridmap. This gridmap is seperated in a static layer and a dynamic layer. The static layer contains all objects that do not move or have functionality. Like walls, floors and still boxes. The dynamic layer contains all functional blocks, enemies and entities. Over this layer a script is run. This scripts actually converts the enemies from static objects to actual ingame entities. Activation blocks like buttons and switches are matched with doors of the same color. This way a person can have many different buttons match to many different doors. 
+
+# Creating the rooms
+
+When creating a new custom room, a copy of the template needs to be made. In this template, a green start block is already present. From that location a room can be built. When the desired width and height has been reached, a read end block needs to be in place to signal to the program what part of the scene is the actual room. On both sides of the room, a left and right closed door needs to be present. This is to make sure that the paths are able to be drawn, if this is not done the room is taken out of the rotation.
