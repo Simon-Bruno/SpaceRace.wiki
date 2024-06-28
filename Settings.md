@@ -1,4 +1,4 @@
-# Settings
+# The Settings Page
 The settings page provides a way for the user to change a variety of options. The settings page can be accessed via the menu and the pause menu. The settings page allows the settings data to be saved and loaded the next time the game is opened. Finally, the settings container tab consists of three tabs, which are Graphics Audio and Controls.  
 
 ## Loading Settings Data
